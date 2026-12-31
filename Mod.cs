@@ -13,9 +13,9 @@ public sealed record ModMetadata : IModMetadata
 {
     public string ModGuid { get; init; } = "com.bensburnedwaffles.fullflash";
     public string Name { get; init; } = "Full Flash";
-    public string Author { get; init; } = "Codex";
+    public string Author { get; init; } = "bens burned waffles";
     public Version Version { get; init; } = new("1.2.0");
-    public Range SptVersion { get; init; } = new("5.0.1");
+    public Range SptVersion { get; init; } = new(">=5.0.0 <5.1.0");
     public List<string>? Contributors { get; init; } = [];
     public List<string>? Incompatibilities { get; init; } = [];
     public Dictionary<string, Range>? ModDependencies { get; init; } = [];
